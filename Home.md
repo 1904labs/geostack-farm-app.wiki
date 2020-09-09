@@ -1,1 +1,26 @@
-Welcome to the geohack-collab-project wiki!
+# Welcome to the geohack-collab-project wiki!
+
+## How to contribute :computer:
+
+1. If you haven't already, clone the [repo](https://github.com/1904labs/geohack-team-project) and follow setup the instructions.
+1. Claim an [issue](https://github.com/1904labs/geohack-team-project/issues) in the repo by adding the `Assignee` as yourself. We use Github Issues to track and organize tasks for the project.
+1. Create a feature branch:
+
+   :point_up: If you are not familiar with git, [here](https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/) is a quick guide to get you up to date with the basic concepts.
+
+   1. `git checkout -b $issue_number_issue_title`
+
+      For example:
+
+      `git checkout -b 1_create_header_component`
+
+1. Write code :relaxed:!
+1. Push local feature branch to remote  
+   `$ git push origin $branch_name`
+1. Create [Pull Request](https://github.com/1904labs/geohack-team-project/pulls).
+
+   Be sure to summarize the changes you made for the feature and give a descriptive title.
+
+   After that, submit the PR!
+
+1. Wait for PR reviewers to approve the PR.

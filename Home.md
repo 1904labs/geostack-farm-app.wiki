@@ -24,3 +24,4 @@
    After that, submit the PR!
 
 1. Wait for PR reviewers to approve the PR.
+1. [Merge PR](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request) into `master` branch

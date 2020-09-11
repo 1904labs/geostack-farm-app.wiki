@@ -3,6 +3,7 @@
 ## Table of Contents
 * [Project background](#project-background)
 * [How to contribute](#how-to-contribute)
+* [HCD Deliverables](#hcd-deliverables)
 
 ## Project background 📚 
 
@@ -32,3 +33,7 @@
 
 1. Wait for PR reviewers to approve the PR.
 1. [Merge PR](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request) into `master` branch
+
+## HCD Deliverables
+* [Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/consumer.png)
+* [Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/livestock.png)

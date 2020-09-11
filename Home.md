@@ -14,7 +14,7 @@
 1. Claim an [issue](https://github.com/1904labs/geohack-team-project/issues) in the repo by adding the `Assignee` as yourself. We use Github Issues to track and organize tasks for the project.
 1. Create a feature branch:
 
-   :point_up: If you are not familiar with git, [here](https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/) is a quick guide to get you up to date with the basic concepts.
+   ☝️  If you are not familiar with git, [here](https://www.freecodecamp.org/news/learn-the-basics-of-git-in-under-10-minutes-da548267cc91/) is a quick guide to get you up to date with the basic concepts.
 
    1. `git checkout -b $issue_number_issue_title`
 

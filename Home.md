@@ -1,6 +1,13 @@
 # Welcome to the geohack-collab-project wiki!
 
-## How to contribute :computer:
+## Table of Contents
+* [Project background](#project-background)
+* [How to contribute](#how-to-contribute)
+
+## Project background 📚 
+
+
+## How to contribute 💻 
 
 1. If you haven't already, clone the [repo](https://github.com/1904labs/geohack-team-project) and follow setup the instructions.
 1. Claim an [issue](https://github.com/1904labs/geohack-team-project/issues) in the repo by adding the `Assignee` as yourself. We use Github Issues to track and organize tasks for the project.
@@ -14,7 +21,7 @@
 
       `git checkout -b 1_create_header_component`
 
-1. Write code :relaxed:!
+1. Write code 😸 !
 1. Push local feature branch to remote  
    `$ git push origin $branch_name`
 1. Create [Pull Request](https://github.com/1904labs/geohack-team-project/pulls).

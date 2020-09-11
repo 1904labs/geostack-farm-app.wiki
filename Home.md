@@ -3,7 +3,7 @@
 ## Table of Contents
 * [Project background](#project-background)
 * [How to contribute](#how-to-contribute)
-* [HCD Deliverables](#hcd)
+* [Human Centered Design](#hcd)
 
 ## Project background 📚 
 

@@ -41,3 +41,4 @@ A journey map is a visualization of the process that a person goes through in or
 Journey maps were created for both the consumer and farmer:
 * [Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/consumer.png)
 * [Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/livestock.png)
+* [Crop Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/crop.png)

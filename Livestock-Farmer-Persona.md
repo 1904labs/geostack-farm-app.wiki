@@ -53,4 +53,4 @@ The journey for the livestock farmer may vary slightly depending on the type of 
 
 ## Journey Map
 ![Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/png/livestock.png)
-[Download as PDF](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/pdf/livestock.pdf)
+[Download as PDF](https://github.com/1904labs/geohack-collab-project/raw/atruemper1904-patch-4/docs/assets/pdf/livestock.pdf)

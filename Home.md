@@ -35,4 +35,9 @@ Agricultural industries have been severely impacted by COVID-19's disruption of 
 1. [Merge PR](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request) into `master` branch
 
 ## HCD
-[Personas](https://github.com/1904labs/geohack-collab-project/wiki/Personas)
+Human-centered design investigates the needs, motivations, obstacles, and blockers for the people involved with the application. For this geospatial hackathon, this includes key players in the farm-to-table supply chain. 
+
+### [Personas:](https://github.com/1904labs/geohack-collab-project/wiki/Personas)
+* [Consumer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Consumer-Persona)
+* [Livestock Farmer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Livestock-Farmer-Persona)
+* [Crop Farmer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Crop-Farmer-Persona)

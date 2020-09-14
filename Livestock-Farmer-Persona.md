@@ -8,15 +8,16 @@ _This persona is based off of a single interview. All identifying information ha
 
 **Profession:** Cattle Farmer
 
-> Both sides of this got lazy and now the consumer is paying twice as much and we are breaking even._
+> "Both sides of this got lazy and now the consumer is paying twice as much and we are breaking even."
 
 ![Livestock Farmer Stock Image](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-3/docs/assets/png/LivestockFarmer-stockphoto.png)
 
 # Bio
 Business owner in his early to mid sixties. Family-owned and run business. Although married, the adult children left the farm for college and are not interested in returning to carry on the family business.
 
-Feels screwed over by the big meat companies (Like Tyson Foods), because they manipulate the market to charge both the consumer and the farmer exorbitant fees, while removing the means to cut out the middle man from the supply chain.
+Feels screwed over by the big meat companies (_Like Tyson Foods_), because they manipulate the market to charge both the consumer and the farmer exorbitant fees, while removing the means to cut out the middle man from the supply chain.
 
+### Info
 * Willing to do whatever the consumer wants to sell product
 * Primarily selling through word of mouth
 
@@ -24,13 +25,11 @@ Feels screwed over by the big meat companies (Like Tyson Foods), because they ma
 
 # Motivations and Objectives
 * Mutually beneficial to sell directly to the consumer
-* Sell a whole animal at a time.
+* MUST Sell a whole animal at a time.
 * Willing to invest in creating own butcher facility on site to process meat.
 ### WANTS/NEEDS
-* Available Butchering services
-Bring back the custom butcher or get consumer to verify meat quality at ownership
-* Reduce reliance on Meat Inspectors
-Can't butcher animal without inspection, but this job can be done by the butcher or the consumer. Limited number of them allows for high cost of service that is unnecessary and driven by large companies.
+* **Available Butchering services** - _Bring back the custom butcher or get consumer to verify meat quality at ownership_
+* **Reduce reliance on Meat Inspectors** - _Can't butcher animal without inspection, but this job can be done by the butcher or the consumer. Limited number of inspectors allows for high cost of service that is unnecessary and driven by large companies._
 
 # Obstacles and Frustrations
 *  Backlogged meat inspector - _waiting several months for inspection to be able to butcher meat._ (controlled by large companies)
@@ -39,9 +38,9 @@ Can't butcher animal without inspection, but this job can be done by the butcher
 *  Consumer needs to take ownership of the meat earlier in the supply chain
 *  Consumers need to know what they want from their butcher
 *  Most Consumers aren't willing to pay large amount upfront to save big and eat for a year, rather than shop weekly.
-*  Unable to "finish" cows (get them to sellable weight without access to feed
+*  Unable to "finish" cows (get them to sellable weight) without access to feed from crop farmers
 *  Can't take animals to auction
-*  Must sell a whole animal (regardless of how many buyers are engaged)
+*  Must sell a whole animal (_regardless of how many buyers are engaged_)
 *  Lobbyists from the large meat companies controlling the market and squeezing out the small farmer
 
 ***

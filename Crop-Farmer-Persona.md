@@ -50,4 +50,4 @@ They plan and inoculate a year ahead. Each week they transport the crop from the
 
 ## Journey Map
 ![Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/png/crop.png)
-[Download as PDF](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/pdf/crop.pdf)
+[Download as PDF](https://github.com/1904labs/geohack-collab-project/raw/atruemper1904-patch-4/docs/assets/pdf/crop.pdf)

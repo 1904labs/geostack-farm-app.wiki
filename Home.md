@@ -35,10 +35,4 @@
 1. [Merge PR](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request) into `master` branch
 
 ## HCD
-### Journey Maps
-A journey map is a visualization of the process that a person goes through in order to accomplish a goal. In its most basic form, journey mapping starts by compiling a series of user actions into a timeline. For more information on journey maps check [this](https://www.nngroup.com/articles/journey-mapping-101) out.
-
-Journey maps were created for both the consumer and farmer:
-* [Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/consumer.png)
-* [Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/livestock.png)
-* [Crop Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/crop.png)
+[Personas](https://github.com/1904labs/geohack-collab-project/wiki/Personas)

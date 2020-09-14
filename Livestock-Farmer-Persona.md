@@ -10,7 +10,7 @@ _This persona is based off of a single interview. All identifying information ha
 
 > Both sides of this got lazy and now the consumer is paying twice as much and we are breaking even._
 
-[IMAGE HERE]
+![Livestock Farmer Stock Image](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-3/docs/assets/png/LivestockFarmer-stockphoto.png)
 
 # Bio
 Business owner in his early to mid sixties. Family-owned and run business. Although married, the adult children left the farm for college and are not interested in returning to carry on the family business.
@@ -33,24 +33,25 @@ Bring back the custom butcher or get consumer to verify meat quality at ownershi
 Can't butcher animal without inspection, but this job can be done by the butcher or the consumer. Limited number of them allows for high cost of service that is unnecessary and driven by large companies.
 
 # Obstacles and Frustrations
-* ...
+*  Backlogged meat inspector - _waiting several months for inspection to be able to butcher meat._ (controlled by large companies)
+*  Butchery services are backlogged and there is no ability to butcher on prem
+*  Lack of consumer engagement
+*  Consumer needs to take ownership of the meat earlier in the supply chain
+*  Consumers need to know what they want from their butcher
+*  Most Consumers aren't willing to pay large amount upfront to save big and eat for a year, rather than shop weekly.
+*  Unable to "finish" cows (get them to sellable weight without access to feed
+*  Can't take animals to auction
+*  Must sell a whole animal (regardless of how many buyers are engaged)
+*  Lobbyists from the large meat companies controlling the market and squeezing out the small farmer
 
 ***
-# The Consumer Journey
-We order from them on Tuesday nights. They give us produce that we have to take, because it's in season. We can customize our order in terms of animal products. Then [husband] picks it up on Wednesday. They have everything out in a bag. you write your name on a sheet of paper and they bring out your stuff.
+# The Livestock Farmer Journey
+The journey for the livestock farmer may vary slightly depending on the type of livestock that one raises and sells, but most livestock farmers share a very similar path to sale and pain points along the way. Note that for the livestock farmer many of the issue that one grapples with along the journey existed before the Covid 19 pandemic. From the farmer’s perspective, the quarantine put stress on the existing bottleneck that raised prices enough for the consumer to begin paying attention. There has been little to no innovation in their industry and they are excited to see innovation happen that help match whole and partial buyers into whole executable order.
+
 
 ## Path to purchase
-![Simple path to purchase for the consumer](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-2/docs/assets/png/Consumer%20Path%20to%20Purchase.png)
-
-### Quotes:
-> They would sell out of some produce items in the first hour.
-
-
-> They email us when it's ready to make an order. Would be nice to have a specific order time and be guaranteed to get what you want.
-
-
-> Turn around time is a little bit too much. Like I have to make the order on Tuesday to pick up Wednesday.... turn around time wasn't quite so fast
+![Simple path to Sale for the Livestock Farmer](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/png/livestock_farmer_path-to-purchase.png)
 
 ## Journey Map
-![Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/consumer.png)
-[Download as PDF](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/pdf/consumer.pdf)
+![Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/png/livestock.png)
+[Download as PDF](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/pdf/livestock.pdf)

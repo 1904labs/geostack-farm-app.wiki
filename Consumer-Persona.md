@@ -1,5 +1,13 @@
+Participant ID: Cmg1
 # The Consumer
 _This persona is based off of a single interview. All identifying information has been changed to protect the interview participant._
+
+**Name:** Jane
+
+**Age:** 33
+
+**Profession:** Educator
+
 > It costs more than going to Schnucks. Fortunately, we are able to do that; not everyone could. Some things aren't available. You might be more willing to get vegetables that weren't on the top of your list. It's kinda good. I wouldn't buy eggplant. Forces you to make something that you like and your improve cooking skills._
 
 ![Consumer Persona Image](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-2/docs/assets/png/ConsumerPersonaPhoto.jpg)

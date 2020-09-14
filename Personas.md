@@ -16,10 +16,10 @@ _Note: None of the information presented in the personas is based on assumption.
 The journey is the experience that the persona goes through when trying to complete a process. Below you will see the journeys that each persona goes through when engaging with the farm-to-table supply chain. Each journey will point out the personas struggles. The friction meter will use color and height on the scale to illustrate and call out what frustrates or blocks a persona from success.
 
 ![Consumer Journey in PNG Format](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/consumer.png)
-[Download PDF of Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/pdf/consumer.pdf)
+[Download PDF of Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/raw/master/docs/assets/pdf/consumer.pdf)
 ***
 ![Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/livestock.png)
-[Download PDF of Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/pdf/livestock.pdf)
+[Download PDF of Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/raw/master/docs/assets/pdf/livestock.pdf)
 ***
 ![Crop Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/crop.png)
-[Download PDF of Crop Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/pdf/crop.pdf)
+[Download PDF of Crop Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/raw/master/docs/assets/pdf/crop.pdf)

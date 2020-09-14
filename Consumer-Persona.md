@@ -4,7 +4,6 @@ _This persona is based off of a single interview. All identifying information ha
 
 ![Consumer Persona Image](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-2/docs/assets/png/ConsumerPersonaPhoto.jpg)
 
-
 # Bio
 Jane is an educator, wife, and mother. She cares about the health and quality of her produce and is willing to pay more for food that is local and organic. She sees it not only as a way to give to her family, but also as a way to give back to the earth and her community.
 
@@ -37,6 +36,19 @@ She joins a CSA as a supplement to her grocery store trips. She shows preference
 ***
 # The Consumer Journey
 We order from them on Tuesday nights. They give us produce that we have to take, because it's in season. We can customize our order in terms of animal products. Then [husband] picks it up on Wednesday. They have everything out in a bag. you write your name on a sheet of paper and they bring out your stuff.
+
 ## Path to purchase
 ![Simple path to purchase for the consumer](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-2/docs/assets/png/Consumer%20Path%20to%20Purchase.png)
 
+### Quotes:
+> They would sell out of some produce items in the first hour.
+
+
+> They email us when it's ready to make an order. Would be nice to have a specific order time and be guaranteed to get what you want.
+
+
+> Turn around time is a little bit too much. Like I have to make the order on Tuesday to pick up Wednesday.... turn around time wasn't quite so fast
+
+## Journey Map
+![Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/consumer.png)
+[Download as PDF](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/pdf/consumer.pdf)

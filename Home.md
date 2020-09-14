@@ -41,3 +41,5 @@ Human-centered design investigates the needs, motivations, obstacles, and blocke
 * [Consumer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Consumer-Persona)
 * [Livestock Farmer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Livestock-Farmer-Persona)
 * [Crop Farmer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Crop-Farmer-Persona)
+
+Each persona includes a simple diagram of their path as part of the farm-to-consumer pipeline, in addition to a journey map with expands this knowledge to include their pain points and the severity of the problems that encounter.

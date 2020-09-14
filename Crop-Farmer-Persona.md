@@ -10,7 +10,7 @@ _This persona is based off of a single interview. All identifying information ha
 
 > The wholesale side of the business has shrunk to a third of what it yous'ed to be. The direct-to-consumer exploded. The more we could grow the more we could sell. We can hardly produce things fast enough.
 
-[IMAGE HERE]
+![Crop farmer stock photo](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/png/crop-farmer-stockphoto.jpg)
 
 # Bio
 "I'm one of the few non-family farmers." Employee of a 25-30 year old family-owned farm. He helps the owners (early to mid 60s) grow and sell mushrooms not only from their farm, but also bring in mushrooms from out of state that can't be grown in his location.
@@ -46,7 +46,7 @@ They plan and inoculate a year ahead. Each week they transport the crop from the
 
 
 ## Path to purchase
-[IMAGE HERE]
+![path to sale for the crop farmer](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/png/crop-farmer-path-to-sale.png)
 
 ## Journey Map
 ![Livestock Farmer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-4/docs/assets/png/crop.png)

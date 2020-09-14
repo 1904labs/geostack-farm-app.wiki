@@ -6,7 +6,7 @@
 * [Human Centered Design](#hcd)
 
 ## Project background 📚 
-
+Agricultural industries have been severely impacted by COVID-19's disruption of the supply chain by which farmers get their products to the general public. The ongoing pandemic has exposed the fragility of food distribution channels, with disruptions resulting in viable goods sitting to spoil while consumers deal with shortages. We will be working to create a system that can serve as a “Plan B” when elements of the traditional food distribution network break down.
 
 ## How to contribute 💻 
 

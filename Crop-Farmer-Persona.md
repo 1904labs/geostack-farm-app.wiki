@@ -41,7 +41,7 @@ He views the added work as worth the return on investment. He's primarily concer
 
 ***
 # The Crop Farmer Journey
-They plan and inoculate a year ahead. Each week they transport the crop from the farm to farm-owned refrigerated storage. They buy mushrooms from other farms ("Things we can't grow"). They post their inventory once a week. They use Weebly, integrated with Square. Take photos of the produce. "All the work happens packing the stuff right before you put it out. The retail sales we get so much more value for everything
+They plan and inoculate a year ahead. Each week they transport the crop from the farm to farm-owned refrigerated storage. They buy mushrooms from other farms ("Things we can't grow"). They post their inventory once a week. They use Weebly, integrated with Square. Take photos of the produce. "All the work happens packing the stuff right before you put it out."
 
 
 

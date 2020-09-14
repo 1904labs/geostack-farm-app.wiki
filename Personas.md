@@ -1,9 +1,11 @@
 # Farm-to-Consumer Personas
 _Understanding the people in the farm-to-table supply chain that are impacted by COVID-19_
-## [Personas](https://ebuxa7.axshare.com/#g=1&p=personas&c=1):
-1. [Consumer Persona](https://ebuxa7.axshare.com/#g=1&p=consumer_persona&c=1)
-2. [Livestock Farmer Persona](https://ebuxa7.axshare.com/#g=1&p=livestock_farmer&c=1)
-3. [Crop Farmer Persona](https://ebuxa7.axshare.com/#g=1&p=crop_farmer&c=1)
+## Personas:
+1. [Consumer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Consumer-Persona)
+2. [Livestock Farmer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Livestock-Farmer-Persona)
+3. [Crop Farmer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Crop-Farmer-Persona)
+
+<small> _View in Axure: https://2z33hx.axshare.com/#id=1vulyv&p=personas&c=1_ </small>
 
 _***Note***: None of the information presented in the personas is based on assumption. Personas are based on interviews with a single person that represents the group. Identifying information of the interviewee has been changed to protect their identities._
 

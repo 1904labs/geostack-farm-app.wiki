@@ -37,5 +37,6 @@ She joins a CSA as a supplement to her grocery store trips. She shows preference
 ***
 # The Consumer Journey
 We order from them on Tuesday nights. They give us produce that we have to take, because it's in season. We can customize our order in terms of animal products. Then [husband] picks it up on Wednesday. They have everything out in a bag. you write your name on a sheet of paper and they bring out your stuff.
-
+## Path to purchase
+![Simple path to purchase for the consumer](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-2/docs/assets/png/Consumer%20Path%20to%20Purchase.png)
 

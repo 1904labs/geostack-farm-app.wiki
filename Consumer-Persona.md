@@ -61,4 +61,4 @@ We order from them on Tuesday nights. They give us produce that we have to take,
 
 ## Journey Map
 ![Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/consumer.png)
-[Download as PDF](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/pdf/consumer.pdf)
+[Download as PDF](https://github.com/1904labs/geohack-collab-project/raw/master/docs/assets/pdf/consumer.pdf)

@@ -43,3 +43,14 @@ Human-centered design investigates the needs, motivations, obstacles, and blocke
 * [Crop Farmer Persona](https://github.com/1904labs/geohack-collab-project/wiki/Crop-Farmer-Persona)
 
 Each persona includes a simple diagram of their path as part of the farm-to-consumer pipeline, in addition to a journey map with expands this knowledge to include their pain points and the severity of the problems that encounter.
+
+***
+# Recommended Reading
+Get a better understanding of the problem as it has been reported.
+
+* [These 5 foods show how coronavirus has disrupted supply chains | National Geographic](https://www.nationalgeographic.com/science/2020/05/covid-19-disrupts-complex-food-chains-beef-milk-eggs-produce/)
+* [BOTTLENECKS IN THE SUPPLY CHAIN WILL HAVE LASTING EFFECTS ON PRODUCERS | Agriculture.com](https://www.agriculture.com/news/livestock/three-producers-speak-out-about-the-effects-of-covid-19-on-their-operations)
+* [THE DISRUPTION OF THE SUPPLY CHAIN BEGINS WITH AGRICULTURE](https://www.agriculture.com/news/business/the-disruption-of-the-supply-chain-begins-with-agriculture)
+* [The Effects of COVID-19 Will Ripple through Food Systems | Scientific American](https://www.scientificamerican.com/article/the-effects-of-covid-19-will-ripple-through-food-systems/)
+* [Coronavirus Food Assistance Program | Farmers.gov](https://www.farmers.gov/cfap)
+* [Q&A: COVID-19 pandemic – impact on food and agriculture](http://www.fao.org/2019-ncov/q-and-a/impact-on-food-and-agriculture/en/)

@@ -10,7 +10,7 @@ _This persona is based off of a single interview. All identifying information ha
 
 > It costs more than going to Schnucks. Fortunately, we are able to do that; not everyone could. Some things aren't available. You might be more willing to get vegetables that weren't on the top of your list. It's kinda good. I wouldn't buy eggplant. Forces you to make something that you like, and improve your cooking skills.
 
-![Consumer Persona Image](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-2/docs/assets/png/ConsumerPersonaPhoto.jpg)
+![Consumer Persona Image](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/ConsumerPersonaPhoto.jpg)
 
 # Bio
 Jane is an educator, wife, and mother. She cares about the health and quality of her produce and is willing to pay more for food that is local and organic. She sees it not only as a way to give to her family, but also as a way to give back to the earth and her community.

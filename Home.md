@@ -54,3 +54,5 @@ Get a better understanding of the problem as it has been reported.
 * [The Effects of COVID-19 Will Ripple through Food Systems | Scientific American](https://www.scientificamerican.com/article/the-effects-of-covid-19-will-ripple-through-food-systems/)
 * [Coronavirus Food Assistance Program | Farmers.gov](https://www.farmers.gov/cfap)
 * [Q&A: COVID-19 pandemic – impact on food and agriculture](http://www.fao.org/2019-ncov/q-and-a/impact-on-food-and-agriculture/en/)
+
+For an condensed overview of the information in these articles, **check out the [Initial HCD Research](https://github.com/1904labs/geohack-collab-project/wiki/Initial-Research-Findings-%7C-HCD)**

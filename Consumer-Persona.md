@@ -60,5 +60,5 @@ We order from them on Tuesday nights. They give us produce that we have to take,
 > "Turn around time is a little bit too much. Like I have to make the order on Tuesday to pick up Wednesday... [I wish] turn around time wasn't quite so fast."
 
 ## Journey Map
-![Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/consumer.png)
-[Download as PDF](https://github.com/1904labs/geohack-collab-project/raw/master/docs/assets/pdf/consumer.pdf)
+![Consumer Journey Map](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/png/F2C-Hack_Consumer%20Journey.png)
+[Download as PDF](https://github.com/1904labs/geohack-collab-project/blob/master/docs/assets/pdf/consumer.pdf)

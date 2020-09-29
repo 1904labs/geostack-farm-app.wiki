@@ -10,7 +10,7 @@ _This persona is based off of a single interview. All identifying information ha
 
 > "Both sides of this got lazy and now the consumer is paying twice as much and we are breaking even."
 
-![Livestock Farmer Stock Image](https://github.com/1904labs/geohack-collab-project/blob/atruemper1904-patch-1/docs/assets/png/LivestockFarmer-stockphoto.png)
+![Livestock Farmer Stock Image](https://github.com/1904labs/geostack-farm-app/blob/master/docs/assets/png/LivestockFarmer-stockphoto.png)
 
 # Bio
 Business owner in his early to mid sixties. Family-owned and run business. Although married, the adult children left the farm for college and are not interested in returning to carry on the family business.
